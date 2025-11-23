@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Contact Form Submission</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background-color: #0D0D0D; color: #F2F2F2;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #0D0D0D;">
+        <tr>
+            <td align="center" style="padding: 40px 20px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" style="max-width: 600px; background-color: #101726; border-radius: 12px; border: 1px solid #1E2940;">
+                    <!-- Header -->
+                    <tr>
+                        <td style="padding: 30px 30px 20px; text-align: center; border-bottom: 1px solid #1E2940;">
+                            <h1 style="margin: 0; font-size: 24px; font-weight: 700; color: #F2F2F2; letter-spacing: -0.5px;">
+                                New Contact Form Submission
+                            </h1>
+                        </td>
+                    </tr>
+                    
+                    <!-- Content -->
+                    <tr>
+                        <td style="padding: 30px;">
+                            <p style="margin: 0 0 20px; font-size: 16px; line-height: 1.6; color: #F2F2F2;">
+                                You have received a new contact form submission from your website.
+                            </p>
+                            
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #1E2940; border-radius: 8px; padding: 20px; margin: 20px 0;">
+                                <tr>
+                                    <td style="padding: 0;">
+                                        <p style="margin: 0 0 10px; font-size: 14px; font-weight: 600; color: #F2F2F2; text-transform: uppercase; letter-spacing: 0.5px;">
+                                            Email Address
+                                        </p>
+                                        <p style="margin: 0; font-size: 18px; color: #F2F2F2; font-weight: 500;">
+                                            {{user_email}}
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-top: 20px;">
+                                <tr>
+                                    <td style="padding: 0;">
+                                        <p style="margin: 0; font-size: 12px; color: #9CA3AF; line-height: 1.5;">
+                                            <strong>Submitted:</strong> {{timestamp}}
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style="padding: 20px 30px; background-color: #0D0D0D; border-top: 1px solid #1E2940; border-radius: 0 0 12px 12px;">
+                            <p style="margin: 0; font-size: 12px; color: #9CA3AF; text-align: center; line-height: 1.5;">
+                                This email was sent from your Truck Spine contact form.<br>
+                                <a href="mailto:{{user_email}}" style="color: #F2F2F2; text-decoration: underline;">Reply to {{user_email}}</a>
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+                
+                <!-- Company Footer -->
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" style="max-width: 600px; margin-top: 20px;">
+                    <tr>
+                        <td style="padding: 20px; text-align: center;">
+                            <p style="margin: 0; font-size: 12px; color: #6B7280; line-height: 1.5;">
+                                Truck Spine LLC<br>
+                                (954) 386-4005 | info@truckspine.com<br>
+                                7901 4th St N # 30033, St. Petersburg, FL 33702
+                            </p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+

@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens (HSL), used by Tailwind semantic colors - STATIC THEME */
+/* Palette mapping (New Theme):
+   - Midnight Black: #0D0D0D → --background
+   - Deep Navy:      #101726 → --card / --secondary
+   - Steel Navy:     #1E2940 → --primary / --accent / --ring
+   - Off-White:      #F2F2F2 → --foreground
+*/
+:root {
+  /* Base surfaces */
+  --background: 0 0% 5%;            /* #0D0D0D */
+  --foreground: 0 0% 95%;           /* #F2F2F2 */
+
+  /* Surfaces */
+  --card: 221 41% 11%;              /* #101726 */
+  --card-foreground: 0 0% 95%;      /* #F2F2F2 */
+
+  /* Subtle surfaces and subtext */
+  --muted: 221 20% 25%;             /* subtle navy */
+  --muted-foreground: 0 0% 95%;
+
+  /* Borders and focus rings */
+  --border: 221 24% 28%;            /* outline on dark */
+  --ring: 221 36% 18%;              /* #1E2940 */
+
+  /* Brand */
+  --primary: 221 36% 18%;           /* #1E2940 */
+  --primary-foreground: 0 0% 95%;
+  --secondary: 221 41% 11%;         /* #101726 */
+  --secondary-foreground: 0 0% 95%;
+
+  /* Accent */
+  --accent: 221 36% 18%;            /* Steel Navy */
+}
+
+/* Base resets and typography */
+@layer base {
+  html, body {
+    @apply bg-background text-foreground scroll-smooth font-sans;
+  }
+  h1, h2, h3, h4 {
+    @apply tracking-tight text-foreground;
+  }
+  a {
+    @apply text-secondary hover:text-primary transition-colors;
+  }
+}
+
+/* Components */
+@layer components {
+  .btn-base {
+    @apply inline-flex items-center justify-center font-semibold rounded-md transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+  }
+  .card-base {
+    @apply bg-card text-card-foreground border border-border rounded-xl shadow-card hover:shadow-soft transition-shadow;
+  }
+  .container-max {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+
+/* Spotlight effect for cards (keeps theme colors/borders from .card-base) */
+.card-spotlight {
+  position: relative;
+  overflow: hidden;
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+  --spotlight-color: rgba(0, 102, 204, 0.06);
+}
+.card-spotlight::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at var(--mouse-x) var(--mouse-y), var(--spotlight-color), transparent 80%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+.card-spotlight:hover::before,
+.card-spotlight:focus-within::before {
+  opacity: 0.6;
+}
