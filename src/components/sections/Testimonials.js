@@ -95,8 +95,8 @@ export default function Testimonials() {
             >
               {duplicated.map((t, i) => (
                 <div key={`${t.name}-${i}`} className="w-full flex-shrink-0">
-                  <div className="px-0">
-                    <Card className="rounded-none w-[90%] sm:w-[70%] md:w-[55%] lg:w-[50%] mx-auto min-h-72 p-8">
+                  <div className="px-2">
+                    <Card className="rounded-lg w-[95%] sm:w-[85%] md:w-[80%] lg:w-[75%] mx-auto min-h-72 p-8">
                       <div className="flex items-center gap-3">
                         <div className="relative h-12 w-12 overflow-hidden rounded-full">
                           <Image src={t.image} alt={t.name} fill className="object-cover" />

@@ -92,7 +92,7 @@ export default function CallToAction() {
             </div>
           )}
           <div className="mt-4 text-center text-sm text-white">
-            Or reach us directly: <a href="tel:+19543864005" className="underline text-white">(954) 386-4005</a> · <a href="mailto:info@truckspine.com" className="underline text-white">info@truckspine.com</a>
+            Or reach us directly: <a href="tel:+7272282325" className="underline text-white">(727) 228-2325</a> · <a href="mailto:info@truckspine.com" className="underline text-white">info@truckspine.com</a>
           </div>
         </div>
       </Container>

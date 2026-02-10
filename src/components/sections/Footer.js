@@ -35,7 +35,7 @@ export default function Footer() {
             <ul className="mt-3 space-y-2 text-sm text-foreground">
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
-                <a href="tel:+19543864005" className="text-white hover:text-primary">(954) 386-4005</a>
+                  <a href="tel:+7272282325" className="text-white hover:text-primary">(727) 228-2325</a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
@@ -43,7 +43,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="h-4 w-4" />
-                <span className="text-white">7901 4th St N # 30033,<br /> St. Petersburg, FL 33702</span>
+                <span className="text-white">7409 4th St N, 10213,<br /> St. Petersburg, FL 33702</span>
               </li>
             </ul>
           </div>

@@ -89,7 +89,12 @@ export default function Hero() {
             <h1 className="text-4xl font-extrabold sm:text-5xl">Affordable dispatch services, with high-paying loads</h1>
             <p className="mt-4 max-w-xl text-base sm:text-lg text-foreground">
               We are looking for long term partners because we know that your success is our success. Maximize your earning potential with our{' '}
-              <Link href="/services/" className="text-secondary underline underline-offset-4 decoration-secondary hover:text-primary">services</Link>.
+              <Link
+                href="/services/"
+                className="text-white font-bold underline underline-offset-4 decoration-white hover:text-primary"
+              >
+                services
+              </Link>.
             </p>
             <div className="mt-6">
               <Button as="a" href="tel:+19543864005" size="lg" className="text-base font-semibold">

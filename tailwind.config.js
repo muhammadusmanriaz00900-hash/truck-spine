@@ -4,7 +4,6 @@ export default {
     "./src/app/**/*.{js,jsx}",
     "./src/components/**/*.{js,jsx}"
   ],
-  darkMode: false,
   theme: {
     extend: {
       fontFamily: {

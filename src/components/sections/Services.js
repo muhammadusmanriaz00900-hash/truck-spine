@@ -16,7 +16,7 @@ export default function Services() {
         {/* Adjust to 3 cards per row on desktop */}
         <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
           <Card imageSrc="/dryvan.webp" imageAlt="Full Dispatch Service" title="Full Dispatch Service" icon={Search} spotlight spotlightColor="rgba(59, 130, 246, 0.15)" className="h-full">
-            <ul className="mt-2 space-y-2 text-sm text-foreground">
+            <ul className="mt-2 list-disc list-inside space-y-2 text-sm text-foreground">
               <li>Dedicated Dispatcher</li>
               <li>Load Booking & Rate Negotiation</li>
               <li>Carrier Packets & Paperwork Handling</li>
@@ -26,14 +26,14 @@ export default function Services() {
           </Card>
 
           <Card imageSrc="/reefers.png" imageAlt="Back‑Office & Compliance Support" title="Back‑Office & Compliance Support" icon={FileText} spotlight spotlightColor="rgba(59, 130, 246, 0.15)" className="h-full">
-            <ul className="mt-2 space-y-2 text-sm text-foreground">
+            <ul className="mt-2 list-disc list-inside space-y-2 text-sm text-foreground">
               <li>Invoices, factoring coordination, COIs, MC authority help</li>
               <li>Especially good for new authorities</li>
             </ul>
           </Card>
 
           <Card imageSrc="/hotshots.jpeg" imageAlt="24/7 Emergency Support" title="24/7 Emergency Support" icon={Headphones} spotlight spotlightColor="rgba(59, 130, 246, 0.15)" className="h-full">
-            <ul className="mt-2 space-y-2 text-sm text-foreground">
+            <ul className="mt-2 list-disc list-inside space-y-2 text-sm text-foreground">
               <li>After‑hours dispatching</li>
               <li>Real‑time updates</li>
               <li>Load issues handled while you keep driving</li>
